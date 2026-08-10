@@ -41,7 +41,7 @@ npm install @toragonite/claude-mesh
 ### Spawn and manage a background agent
 
 ```ts
-import { spawnAgent, listAgents, agentLogs, stopAgent } from 'claude-mesh';
+import { spawnAgent, listAgents, agentLogs, stopAgent } from '@toragonite/claude-mesh';
 
 const agent = await spawnAgent({
   name: 'builder',
@@ -66,7 +66,7 @@ claude-mesh attach <jobId>
 ### Talk to it over the mesh
 
 ```ts
-import { MeshGateway } from 'claude-mesh';
+import { MeshGateway } from '@toragonite/claude-mesh';
 
 const gw = new MeshGateway({ cwd: process.cwd() });
 await gw.start();
@@ -87,7 +87,7 @@ instructions**; the library labels it as such when it renders one.
 ### Bridge two accounts
 
 ```ts
-import { MeshBridge } from 'claude-mesh';
+import { MeshBridge } from '@toragonite/claude-mesh';
 
 const bridge = new MeshBridge({
   participants: [`${process.env.HOME}/.claude`, `${process.env.HOME}/.claude-work`],
