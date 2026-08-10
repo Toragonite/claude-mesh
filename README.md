@@ -33,7 +33,7 @@ into a small, typed API:
 ## Install
 
 ```sh
-npm install claude-mesh
+npm install @toragonite/claude-mesh
 ```
 
 ## Quick start

@@ -1,6 +1,9 @@
 {
-  "name": "claude-mesh",
+  "name": "@toragonite/claude-mesh",
   "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Spawn, manage, and message Claude Code background agents (claude --bg) from Node — a local session mesh over Claude Code's cross-session messaging. Zero-dependency library + CLI. Unofficial.",
   "keywords": [
     "claude",
